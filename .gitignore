@@ -1,0 +1,47 @@
+# ========== Build results ==========
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Rider/VS build folders (extra safety)
+*.user
+*.suo
+.vs/
+
+# ========== NuGet ==========
+*.nupkg
+# (si usas paquetes restaurados localmente)
+packages/
+.vs/nuget/
+
+# ========== Cache / tooling ==========
+_ReSharper*/
+*.DotSettings.user
+*.resharper
+.idea/
+.vscode/
+
+# ========== Logs ==========
+*.log
+logs/
+
+# ========== Publish / packaging ==========
+publish/
+dist/
+out/
+
+# ========== OS files ==========
+.DS_Store
+Thumbs.db
+
+# ========== Secrets ==========
+*.env
+.env.*
+secrets.json
+*.secrets.json
+
+# ========== Avalonia-specific (opcional) ==========
+# (por si tu proyecto genera artefactos de salida)
+*.cache
+avalonia-store/
